@@ -1,0 +1,6 @@
+{
+  "name": "MK Video Downloader",
+  "description": "تطبيق احترافي لتحميل الفيديوهات من منصات التواصل الاجتماعي مع معالجة العلامة المائية لشعار محمود بن كامل وبنية Android Kotlin المعيارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
