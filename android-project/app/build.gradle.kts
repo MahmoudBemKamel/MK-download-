@@ -66,7 +66,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
     // FFmpegKit for hardware-friendly video & watermark compositing
-    implementation("com.arthenica:ffmpeg-kit-https:6.0-2")
+    implementation("dev.ffmpegkit-maintained:ffmpeg-kit-full-gpl:8.1.9")
 
     // Image loading & Media3 playback
     implementation("io.coil-kt:coil-compose:2.7.0")
